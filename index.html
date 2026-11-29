@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Төрсөн өдрийн мэнд 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:wght@600;700&display=swap');
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(circle at 15% 15%,#ffe0ec,transparent 35%),radial-gradient(circle at 85% 80%,#e9e3ff,transparent 35%),linear-gradient(140deg,#fff8f3,#ffedf4);font-family:Nunito,sans-serif;color:#795b6b}
+.card{width:min(700px,100%);text-align:center;background:#ffffffc9;border:1px solid #fff;border-radius:30px;padding:clamp(22px,5vw,45px);box-shadow:0 20px 70px #b77a9630}
+.tag{color:#bc6d91;font-size:12px;font-weight:800;letter-spacing:2px}
+h1{font-family:"Playfair Display",serif;font-size:clamp(38px,8vw,65px);line-height:1.1;color:#9c5276;margin:15px 0}
+.intro{line-height:1.7}
+.cakearea{height:225px;display:grid;place-items:center;position:relative}
+.cake{position:relative;width:230px;height:170px;filter:drop-shadow(0 8px 9px #b47c8c40)}
+.plate{position:absolute;bottom:5px;width:230px;height:17px;background:linear-gradient(#fff,#e7c6d4);border-radius:50%}
+.base{position:absolute;bottom:20px;left:20px;width:190px;height:68px;background:linear-gradient(90deg,#e89cb6,#ffdae2,#e99db8);border-radius:13px;border-bottom:8px solid #d77d9b}
+.upper{position:absolute;bottom:78px;left:38px;width:154px;height:53px;background:linear-gradient(90deg,#f8c4d2,#fff1eb,#f5b6c9);border-radius:12px;border-bottom:6px solid #e4a1b5}
+.cream{position:absolute;bottom:118px;left:38px;width:154px;height:20px;background:#fff4f2;border-radius:50%}
+.candle{position:absolute;bottom:132px;width:12px;height:43px;background:repeating-linear-gradient(135deg,#fff 0 6px,#ff91b4 6px 12px);border-radius:4px}
+.ca{left:72px}.cb{left:109px;height:51px;bottom:138px}.cc{left:146px}
+.flame{position:absolute;top:-18px;left:1px;width:10px;height:16px;border-radius:50% 50% 40% 40%;background:radial-gradient(#fff8a8,#ffad43,#ff7840);animation:flicker .5s alternate infinite}
+@keyframes flicker{to{transform:rotate(9deg) scale(.85)}}
+.spark{position:absolute;color:#dba3bf;font-size:25px;animation:float 2.5s ease-in-out infinite}.left{left:8%;top:30%}.right{right:8%;top:20%}
+@keyframes float{50%{transform:translateY(-12px) rotate(10deg)}}
+input#reveal{position:absolute;opacity:0;pointer-events:none}
+.btn{display:inline-block;background:linear-gradient(110deg,#ed86a9,#b49aeb);color:white;padding:14px 24px;border-radius:99px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px #c879a840;transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+#reveal:checked~.cakearea .flame{opacity:0;transform:translateY(-14px) scale(.3);transition:.35s}
+#reveal:checked~.hint{display:none}
+#reveal:checked~.btn{display:none}
+#reveal:checked~.message{display:block;animation:fadeup .7s both}
+#reveal:checked~.giftbtn{display:inline-block}
+.message{display:none;margin:25px auto 0;max-width:540px;line-height:1.9}
+.message h2{font-family:"Playfair Display",serif;color:#aa5f82;font-size:clamp(24px,5vw,34px)}
+.message p{margin:10px 0}
+.giftbtn{display:none;margin:15px auto 0;cursor:pointer;background:#fff1f7;color:#a85c7d;border:1px dashed #d99bb6;border-radius:99px;padding:11px 19px;font-weight:800}
+#gift{display:none;margin:12px auto 0;background:#fff4f8;border-radius:16px;padding:18px;line-height:1.8}
+#gift:target{display:block;animation:fadeup .4s}
+.signature{font-family:"Playfair Display",serif;font-style:italic;color:#b46f92}
+.footer{margin-top:24px;font-size:12px;color:#b291a1}
+@keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.confetti{position:fixed;top:-20px;left:10%;font-size:20px;animation:fall 6s linear infinite;pointer-events:none}
+.confetti:nth-child(2){left:30%;animation-delay:1.2s}.confetti:nth-child(3){left:55%;animation-delay:2s}.confetti:nth-child(4){left:75%;animation-delay:3s}.confetti:nth-child(5){left:90%;animation-delay:.7s}
+@keyframes fall{to{transform:translateY(110vh) rotate(400deg)}}
+</style>
+</head>
+<body>
+<span class="confetti">✦</span><span class="confetti">♡</span><span class="confetti">✧</span><span class="confetti">✦</span><span class="confetti">♡</span>
+<main class="card">
+<div class="tag">ӨНӨӨДӨР ЧИНИЙ ӨДӨР ✨</div>
+<h1>Төрсөн өдрийн<br>мэнд хүргэе!</h1>
+<p class="intro">Real baddie in Seoul 💋<br>Хүслээ бодоод лаагаа үлээгээрэй 💗</p>
+<input type="checkbox" id="reveal">
+<div class="cakearea">
+<span class="spark left">✧</span><span class="spark right">✦</span>
+<div class="cake" aria-label="Birthday cake">
+<div class="plate"></div><div class="base"></div><div class="upper"></div><div class="cream"></div>
+<div class="candle ca"><span class="flame"></span></div><div class="candle cb"><span class="flame"></span></div><div class="candle cc"><span class="flame"></span></div>
+</div>
+</div>
+<p class="hint">Лаагаа унтраах товчийг дараарай 🌟</p>
+<label class="btn" for="reveal">Лаагаа үлээх 🕯️</label>
+<section class="message">
+<h2>Хайрт найздаа төрсөн өдрийн мэнд хүргэе! 🌷</h2>
+<p>Юун түрүүнд хайрт найздаа төрсөн өдрийн хамгийн халуун мэндийг хүргэе! Энэ олон жилийн турш надтай хамт байж, намайг ойлгож, хэрэгтэй үед минь тусалж, үргэлж дэмжиж ирсэнд чинь үнэхээр их баярлалаа.</p>
+<p>Анх танилцаж байхдаа бид ийм олон жил найзалж, бие биедээ ийм их дасаж, ийм чухал хүмүүс болно гэж төсөөлөөгүй байх. Харин одоо бодоход хамтдаа өнгөрүүлсэн мөч, инээж хөхөрсөн өдөр, ярилцсан яриа бүр минь надад нандин дурсамж болж үлджээ. Чам шиг найзтай байна гэдэг миний хувьд үнэхээр аз завшаан шүү.</p>
+<p>Өнөөдөр бол онцгой өдөр — миний найзын өдөр. Тиймээс өнөөдөр бүх санаа зовнил, хэцүү зүйлс, бүтэхгүй байгаа бүхнээ түр ч болов мартаад зүгээр л өөрийгөө баярлуулаарай. Чи өнөөдөр юу ч бодолгүй инээж, дуртай зүйлээ хийж, хүссэнээрээ хөгжилдөж, хамгийн гоё дурсамжаа бүтээгээсэй гэж хүсэж байна.</p>
+<p>Найз нь хэдий хол байгаа ч гэсэн үргэлж ярилцаж байгаарай. Хэцүү үедээ хэлж, баярлах үедээ хамт баярлаж, уйлах үедээ уйлж, хэнд ч хэлж чадахгүй юм шиг санагдах үедээ найз руугаа залгаж байгаарай. 😛 Найз нь хамгийн жаргалтай мөчүүдэд чинь ч, хэцүү үед чинь ч хамт байна шүү. Эргээд ирэх өдрүүдээр чинь цаг зав гаргаж уулзаж чадахгүй байгаад уучлаарай. Too much love, babygirl. Sharkow 💗</p>
+
+
+</section>
+<a class="giftbtn" href="#gift">🎁 Нууц бэлэг нээх</a>
+<div id="gift">Миний найз байгаагаараа л онцгой. Тэр чинь л надад таалагддаг. Хичээгээрэй, хүний нутагт биеэ сайн бодоод, их юм сурч мэдээд, эрдэм номоо өвөртлөөд эх орондоо ирээрэй. 💗</div>
+<div class="footer">Made in Ganhuu ♡</div>
+</main>
+</body>
+</html>
